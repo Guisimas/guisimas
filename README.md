@@ -1,6 +1,6 @@
 ## Olá, eu sou o Guilherme
 
-### Data Engineer | Python · SQL · Spark · Databricks · Azure · AWS · AirFlow · dbt · Docker · Terraform
+### Data Engineer | Python · SQL · Spark · Databricks · Azure · AWS · Airflow · dbt · Docker · Terraform
 
 Engenheiro de dados que constrói pipelines confiáveis, do dado bruto ao dado pronto para decisão. Desenvolvo soluções de ETL/ELT com Python, SQL, PySpark e Databricks, com foco em qualidade de dados, testes e boas práticas de produção.
 
