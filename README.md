@@ -6,16 +6,6 @@ Engenheiro de dados que constrói pipelines confiáveis, do dado bruto ao dado p
 
 ## Projetos
 
-### [Lakehouse de Compras Públicas](https://github.com/Guisimas/lakehouse-compras-publicas)
-
-**Problema:** os dados de compras do governo federal vêm de duas APIs diferentes, paginados, com registros inválidos e contratos publicados com meses de atraso.
-
-**Solução:** pipeline batch semanal, incremental e idempotente em arquitetura medalhão, do JSON bruto a um star schema pronto para análise.
-
-**Destaques:** histórico de fornecedores com AUTO CDC, quarentena de registros inválidos, dashboard e alerta de qualidade, deploy dev/prod com Asset Bundles e GitHub Actions, testes com pytest.
-
-**Stack:** Python · PySpark · SQL · Lakeflow · Delta Lake · Unity Catalog · GitHub Actions
-
 ### [Torre de Controle Logística NovaRota](https://github.com/Guisimas/torre-controle-novarota)
 
 **Problema:** um marketplace com 5 centros de distribuição e duas transportadoras não sabe onde estoura o SLA nem quanto isso custa, porque os dados vêm de 10 sistemas, em 5 formatos e cheios de sujeira.
@@ -25,6 +15,16 @@ Engenheiro de dados que constrói pipelines confiáveis, do dado bruto ao dado p
 **Destaques:** AI Functions para ler contratos em PDF e reclamações do SAC, modelo de risco de atraso com MLflow, consumo por dashboard, Genie e app React, 47 testes com pytest e CI no GitHub Actions.
 
 **Stack:** SQL · Python · Lakeflow · Unity Catalog · MLflow · Databricks Apps
+
+### [Lakehouse de Compras Públicas](https://github.com/Guisimas/lakehouse-compras-publicas)
+
+**Problema:** os dados de compras do governo federal vêm de duas APIs diferentes, paginados, com registros inválidos e contratos publicados com meses de atraso.
+
+**Solução:** pipeline batch semanal, incremental e idempotente em arquitetura medalhão, do JSON bruto a um star schema pronto para análise.
+
+**Destaques:** histórico de fornecedores com AUTO CDC, quarentena de registros inválidos, dashboard e alerta de qualidade, deploy dev/prod com Asset Bundles, testes com pytest e CI no GitHub Actions.
+
+**Stack:** Python · PySpark · SQL · Lakeflow · Delta Lake · Unity Catalog · GitHub Actions
 
 ### CreditPulse (em desenvolvimento)
 
