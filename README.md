@@ -22,7 +22,7 @@ Engenheiro de dados que constrói pipelines confiáveis, do dado bruto ao dado p
 
 **Solução:** pipeline medalhão em SQL que entrega SLA confiável, custo por entrega e detecção de baixa falsa pelo GPS.
 
-**Destaques:** AI Functions para ler contratos em PDF e reclamações do SAC, modelo de risco de atraso com MLflow, consumo por dashboard, Genie e app React, tudo num job só.
+**Destaques:** AI Functions para ler contratos em PDF e reclamações do SAC, modelo de risco de atraso com MLflow, consumo por dashboard, Genie e app React, 47 testes com pytest e CI no GitHub Actions.
 
 **Stack:** SQL · Python · Lakeflow · Unity Catalog · MLflow · Databricks Apps
 
