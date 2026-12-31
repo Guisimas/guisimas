@@ -26,15 +26,15 @@ Engenheiro de dados que constrói pipelines confiáveis, do dado bruto ao dado p
 
 **Stack:** Python · PySpark · SQL · Lakeflow · Delta Lake · Unity Catalog · GitHub Actions
 
-### CreditPulse (em desenvolvimento)
+### [CreditPulse](https://github.com/Guisimas/creditpulse-data-platform) (em desenvolvimento)
 
-**Problema:** monitorar o risco de uma carteira de crédito exige indicadores como PD, safra e roll rate sempre atualizados.
+**Problema:** acompanhar uma carteira de crédito só no fechamento do mês atrasa a reação a atrasos, inadimplência e mudanças de risco.
 
-**Solução:** pipeline orientado a eventos que calcula os indicadores no Databricks e serve os resultados em PostgreSQL no Azure.
+**Solução:** plataforma de dados em tempo real que captura cada mudança do banco transacional (CDC), processa em streaming e entrega posição da carteira, alertas e indicadores de risco (PD, safra e roll rate).
 
-**Destaques:** infraestrutura com Terraform e Docker e dashboard de negócio em Power BI.
+**Destaques:** CDC com Debezium e Kafka Connect, eventos Avro no Redpanda com contratos checados no CI, streaming com Flink, latência ponta a ponta p95 de 8,4 s, API com p95 de 22,8 ms, infraestrutura no Azure com Terraform e observabilidade com Prometheus e Grafana.
 
-**Stack:** Databricks · Azure · PostgreSQL · Terraform · Docker · Power BI
+**Stack:** Python · PostgreSQL · Debezium · Redpanda · Flink · Avro · Databricks · Terraform · Azure · Prometheus · Grafana · Power BI
 
 ## Ferramentas
 
@@ -65,6 +65,14 @@ Engenheiro de dados que constrói pipelines confiáveis, do dado bruto ao dado p
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" height="30" alt="Terraform" />
   <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg" height="30" alt="Kafka" />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/apacheflink" height="30" alt="Flink" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prometheus/prometheus-original.svg" height="30" alt="Prometheus" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" height="30" alt="Grafana" />
+  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="Git" />
 </div>
 
@@ -72,9 +80,11 @@ Engenheiro de dados que constrói pipelines confiáveis, do dado bruto ao dado p
 - **Processamento e transformação:** pandas, Spark, dbt
 - **Orquestração:** Airflow, Azure Data Factory, Lakeflow Jobs
 - **Plataformas:** Databricks, Delta Lake
+- **Streaming e CDC:** Debezium, Kafka Connect, Redpanda (Kafka), Flink, Avro
 - **Cloud:** Azure (Data Factory, Blob Storage, DevOps), AWS (S3)
 - **Bancos de dados:** SQL Server, PostgreSQL, MySQL, Oracle
 - **Infraestrutura e CI/CD:** Docker, Terraform, Git, Azure DevOps, GitHub Actions
+- **Observabilidade:** Prometheus, Grafana
 - **BI e ERP:** Power BI, Protheus
 
 ## Contato
